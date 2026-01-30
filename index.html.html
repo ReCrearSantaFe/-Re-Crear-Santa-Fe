@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>(Re)Crear Santa Fe</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #4CAF50, #2e7d32);
+      color: white;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 1rem; }
+    header p { max-width: 700px; margin: auto; font-size: 1.2rem; }
+
+    nav {
+      background: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,.08);
+    }
+    nav a {
+      text-decoration: none;
+      color: #2e7d32;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      color: #2e7d32;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1.8rem;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0,0,0,.08);
+    }
+
+    .cta {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 1.5rem;
+      background: white;
+      color: #2e7d32;
+      padding: 0.8rem 1.8rem;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #1b1b1b;
+      color: #bbb;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo-recrear.png" alt="Logo Recrear Santa Fe" style="max-width:120px; margin-bottom:1.5rem;" />
+    <h1>(Re)Crear Santa Fe</h1>
+    <p>ONG juvenil de base voluntaria, apartidaria y areligiosa, comprometida con la ayuda humanitaria y la promoción de la cultura juvenil en la provincia de Santa Fe.</p>
+  </header>
+
+  <nav>
+    <a href="#nosotros">Quiénes somos</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#prensa">Prensa</a>
+    <a href="#sumate">Sumate</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="nosotros">
+    <h2>Quiénes somos</h2>
+    <p>
+      (Re)Crear Santa Fe es una organización no gubernamental juvenil, de base voluntaria, apartidaria y areligiosa. Nuestro objetivo es brindar ayuda humanitaria en la provincia de Santa Fe a través de colectas solidarias y visitas a merenderos, geriátricos, casas cuna y otros espacios comunitarios.
+    </p>
+    <p>
+      Además, nos destacamos por la organización de eventos culturales solidarios que buscan promover la cultura juvenil santafesina y, al mismo tiempo, recolectar donaciones destinadas a los espacios que acompañamos.
+    </p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Nuestras líneas de acción</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Ayuda humanitaria</h3>
+        <p>Organización de colectas solidarias y visitas a merenderos, geriátricos, casas cuna y otros espacios que requieren acompañamiento y apoyo comunitario.</p>
+      </div>
+      <div class="card">
+        <h3>Eventos culturales solidarios</h3>
+        <p>Producción de eventos culturales con perspectiva solidaria para promover la cultura juvenil santafesina y reunir donaciones.</p>
+        <div style="margin-top:1.2rem;">
+          <iframe src="https://www.instagram.com/reel/DSWaLIhDaTl/embed" width="100%" height="600" frameborder="0" scrolling="no" allowfullscreen></iframe>
+        </div>
+        <p style="font-size:0.9rem; margin-top:0.5rem;">
+          <a href="https://www.instagram.com/reel/DSWaLIhDaTl/" target="_blank">Ver video en Instagram</a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Participación juvenil</h3>
+        <p>Impulso de la participación activa de jóvenes en acciones solidarias, culturales y comunitarias dentro de la provincia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="prensa">
+    <h2>Prensa</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Convocatoria de (Re)Crear Santa Fe</h3>
+        <p>
+          Agencia Buena Data difundió la convocatoria de voluntariado de (Re)Crear Santa Fe, destacando nuestro trabajo territorial, las colectas solidarias y los eventos culturales con impacto comunitario.
+        </p>
+        <p>
+          <a href="https://www.agenciabuenadata.org/oportunidad/convocatoria-de-recrear-santa-fe" target="_blank">Leer nota completa</a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Cine solidario para un merendero de Santo Tomé</h3>
+        <p>
+          El diario El Litoral cubrió una de nuestras iniciativas culturales solidarias, en la que se realizó una función de cine para recolectar donaciones destinadas a un merendero de la ciudad de Santo Tomé.
+        </p>
+        <p>
+          <a href="https://www.ellitoral.com/area-metropolitana/merendero-cine-solidario-santo-tome_0_nlv8Zp1IK1.html" target="_blank">Leer nota completa</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sumate">
+    <h2>Sumate</h2>
+    <p>
+      Si querés formar parte de (Re)Crear Santa Fe como voluntario o voluntaria, te invitamos a completar el siguiente formulario.
+      También es el canal para quienes deseen conocer más sobre nuestras acciones o proponer articulaciones.
+    </p>
+    <div style="margin-top:2.5rem;">
+      <iframe src="https://forms.gle/aCLLC5vtq85BPwvs8" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Email: voluntariosrecrear.santafe@gmail.com</p>
+    <p>Instagram: @recrear.santafe</p>
+  </section>
+
+  <div class="cta">
+    <h2>Creemos en el poder de las ideas jóvenes</h2>
+    <p>Y en convertirlas en acciones reales.</p>
+    <a href="#sumate">Quiero participar</a>
+  </div>
+
+  <footer>
+    © 2026 (Re)Crear Santa Fe · Hecho con compromiso social
+  </footer>
+
+</body>
+</html>
